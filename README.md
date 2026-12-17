@@ -1,10 +1,10 @@
-# ✦ Career Hunter
+# ✦ Matinta
 
 **Agente inteligente de busca, análise e candidatura a vagas.**
 
-O Career Hunter é um projeto de automação de candidaturas que utiliza inteligência artificial para encontrar oportunidades profissionais, avaliar compatibilidade com o perfil do candidato, personalizar currículos e auxiliar na realização de processos seletivos.
+A Matinta é um projeto de automação de candidaturas que usa inteligência artificial para encontrar vagas, avaliar compatibilidade com o perfil, personalizar currículos e auxiliar em processos seletivos.
 
-A proposta é transformar a busca por emprego em um processo mais estratégico, organizado e automatizado, sem abrir mão da precisão das informações e do controle do candidato sobre suas candidaturas.
+Como a figura do folclore que age em silêncio e só sinaliza o que importa, a proposta é tornar a busca por emprego estratégica, organizada e automatizada, sem abrir mão da precisão das informações e do controle do candidato.
 
 ---
 
@@ -20,7 +20,7 @@ A proposta é transformar a busca por emprego em um processo mais estratégico, 
 
 ## ✦ Como funciona
 
-O Career Hunter será organizado em etapas:
+A Matinta será organizado em etapas:
 
 1. **Busca de oportunidades:** identificação de vagas em plataformas de recrutamento e páginas de carreiras de empresas.
 2. **Análise de compatibilidade:** comparação entre os requisitos da vaga e o perfil profissional.
@@ -53,13 +53,13 @@ A trilha inicial contempla:
 - Avaliação de arquiteturas com Gemini, Python e Playwright.
 - Investigação de integrações com plataformas como Gupy, LinkedIn e Indeed.
 - Seleção de componentes reutilizáveis.
-- Desenvolvimento de uma arquitetura própria, adaptada às necessidades do Career Hunter.
+- Desenvolvimento de uma arquitetura própria, adaptada às necessidades da Matinta.
 
 Os projetos externos utilizados como referência serão avaliados quanto à licença, manutenção, segurança e funcionamento real antes de qualquer incorporação.
 
 ## ✦ Diretrizes e segurança
 
-O Career Hunter deve operar com transparência e responsabilidade.
+A Matinta deve operar com transparência e responsabilidade.
 
 - Nunca inventar experiências, habilidades, qualificações ou informações profissionais.
 - Não realizar autodeclarações ou preencher informações sensíveis sem autorização.
@@ -74,7 +74,7 @@ O Career Hunter deve operar com transparência e responsabilidade.
 ## ✦ Estrutura planejada
 
 ```text
-career-hunter/
+matinta/
 │
 ├── app/
 │   ├── main.py
@@ -124,4 +124,4 @@ Etapas previstas:
 
 ---
 
-*Career Hunter — menos trabalho repetitivo, mais estratégia na busca por oportunidades.*
+*Matinta — Automação silenciosa. Candidaturas precisas.*
