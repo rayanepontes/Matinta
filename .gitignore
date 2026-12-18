@@ -1,0 +1,33 @@
+# Ambiente Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Credenciais e variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Bancos de dados e arquivos locais
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Sessões e dados sensíveis do navegador
+browser_data/
+browser_profiles/
+playwright/.auth/
+.auth/
+
+# Arquivos do sistema e editores
+.DS_Store
+.idea/
+.vscode/
+
+# Metadados gerados pela instalação Python
+*.egg-info/
