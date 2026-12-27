@@ -28,3 +28,6 @@ playwright/.auth/
 .DS_Store
 .idea/
 .vscode/
+
+# Metadados gerados pela instalação Python
+*.egg-info/
