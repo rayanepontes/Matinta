@@ -28,3 +28,8 @@ playwright/.auth/
 .DS_Store
 .idea/
 .vscode/
+
+# Metadados de instalação do pacote
+*.egg-info/
+
+
